@@ -14,11 +14,11 @@ x install YouPlot
 
 ## Code insight
 
-Total: **2,222** lines of code across **56** files in the top 5 languages.
+Total: **2,318** lines of code across **57** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 1,895 | 185 | 410 | 21 |
+| Ruby | 1,991 | 195 | 436 | 22 |
 | Svg | 319 | 0 | 0 | 1 |
 | Rakefile | 8 | 1 | 3 | 1 |
 | Markdown | 0 | 232 | 94 | 1 |
@@ -27,31 +27,32 @@ Total: **2,222** lines of code across **56** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/red-data-tools/YouPlot>
+- **Homepage**: <https://red-data-tools.github.io/YouPlot/>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v0.5.0` (2026-05-24)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 4,882 · **Forks**: 74 · **Open issues**: 38 · **Contributors**: 23
+- **Stars**: 4,881 · **Forks**: 75 · **Open issues**: 38 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 32 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 435
+- **Releases**: 12 · **Merged PRs**: 33 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-24 | 0 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-24 | 0 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-26 | 0 | 3 | 0 | 0 | 0 | 5 |
-| 360d | 2025-12-28 | 1 | 5 | 0 | 6 | 0 | 43 |
-| last720d | 2025-01-02 | 1 | 8 | 0 | 7 | 1 | 51 |
+| 30d | 2026-11-24 | 0 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-25 | 0 | 2 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-25 | 0 | 4 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-27 | 0 | 4 | 0 | 0 | 0 | 7 |
+| 360d | 2025-12-29 | 1 | 6 | 0 | 6 | 0 | 45 |
+| last720d | 2025-01-03 | 1 | 9 | 0 | 7 | 1 | 53 |
 
 ## Improve this data
 
@@ -62,4 +63,4 @@ Install metadata for YouPlot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:25Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:37Z._
