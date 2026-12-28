@@ -14,11 +14,11 @@ x install YouPlot
 
 ## Code insight
 
-Total: **2,481** lines of code across **58** files in the top 5 languages.
+Total: **2,591** lines of code across **59** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 2,154 | 202 | 476 | 23 |
+| Ruby | 2,264 | 196 | 506 | 24 |
 | Svg | 319 | 0 | 0 | 1 |
 | Rakefile | 8 | 1 | 3 | 1 |
 | Markdown | 0 | 232 | 94 | 1 |
@@ -33,7 +33,7 @@ Total: **2,481** lines of code across **58** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.1` (2026-12-26)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **2,481** lines of code across **58** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 39 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 447
+- **Releases**: 13 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 450
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 8 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-28 | 1 | 8 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-28 | 1 | 10 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-30 | 1 | 10 | 0 | 0 | 0 | 17 |
-| 360d | 2026-01-01 | 2 | 12 | 0 | 6 | 0 | 55 |
-| last720d | 2025-01-06 | 2 | 15 | 0 | 7 | 1 | 63 |
+| 30d | 2026-11-28 | 1 | 11 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-29 | 1 | 11 | 0 | 0 | 0 | 17 |
+| 90d | 2026-09-29 | 1 | 13 | 0 | 0 | 0 | 20 |
+| last180d | 2026-07-01 | 1 | 13 | 0 | 0 | 0 | 20 |
+| 360d | 2026-01-02 | 2 | 15 | 0 | 6 | 0 | 58 |
+| last720d | 2025-01-07 | 2 | 18 | 0 | 7 | 1 | 66 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for YouPlot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:22:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:16:19Z._
