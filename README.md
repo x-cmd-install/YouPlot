@@ -14,11 +14,11 @@ x install YouPlot
 
 ## Code insight
 
-Total: **2,591** lines of code across **59** files in the top 5 languages.
+Total: **2,615** lines of code across **59** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 2,264 | 196 | 506 | 24 |
+| Ruby | 2,288 | 196 | 509 | 24 |
 | Svg | 319 | 0 | 0 | 1 |
 | Rakefile | 8 | 1 | 3 | 1 |
 | Markdown | 0 | 232 | 94 | 1 |
@@ -33,26 +33,26 @@ Total: **2,591** lines of code across **59** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.1` (2026-12-26)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 4,883 · **Forks**: 77 · **Open issues**: 38 · **Contributors**: 26
+- **Stars**: 4,884 · **Forks**: 78 · **Open issues**: 38 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 450
+- **Releases**: 13 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 13 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 11 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-31 | 1 | 11 | 0 | 0 | 0 | 17 |
-| 90d | 2026-10-01 | 1 | 13 | 0 | 0 | 0 | 20 |
-| last180d | 2026-07-03 | 1 | 13 | 0 | 0 | 0 | 20 |
-| 360d | 2026-01-04 | 2 | 15 | 0 | 6 | 0 | 58 |
-| last720d | 2025-01-09 | 2 | 18 | 0 | 7 | 1 | 66 |
+| 30d | 2026-12-01 | 1 | 12 | 0 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 1 | 12 | 0 | 0 | 0 | 18 |
+| 90d | 2026-10-02 | 1 | 14 | 0 | 0 | 0 | 21 |
+| last180d | 2026-07-04 | 1 | 14 | 0 | 0 | 0 | 21 |
+| 360d | 2026-01-05 | 2 | 16 | 0 | 6 | 0 | 59 |
+| last720d | 2025-01-10 | 2 | 19 | 0 | 7 | 1 | 67 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for YouPlot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:10:04Z._
